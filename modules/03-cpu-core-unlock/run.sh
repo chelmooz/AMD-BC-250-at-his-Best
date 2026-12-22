@@ -7,6 +7,7 @@
 # CHAQUE démarrage (couvre les deux cas uniformément).
 set -uo pipefail
 source "${BC250_ROOT}/lib/common.sh"
+load_config
 
 title "03 - Déblocage 8 cœurs CPU"
 require_root

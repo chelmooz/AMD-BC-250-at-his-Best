@@ -4,6 +4,7 @@
 # installation complète de bc250-beast.
 set -uo pipefail
 source "${BC250_ROOT}/lib/common.sh"
+load_config
 
 require_bc250
 

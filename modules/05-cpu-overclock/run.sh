@@ -5,6 +5,7 @@
 #     undervolt correspondant peut détruire le CPU (Vid non plafonné).
 set -uo pipefail
 source "${BC250_ROOT}/lib/common.sh"
+load_config
 
 title "05 - Overclock / undervolt CPU"
 require_root
