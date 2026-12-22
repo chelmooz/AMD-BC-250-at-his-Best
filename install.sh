@@ -68,7 +68,7 @@ show_status() {
     echo "CPU threads   : $(nproc)"
     grep -q 'mitigations=off' /proc/cmdline 2>/dev/null && echo "Mitigations   : désactivées" || echo "Mitigations   : actives (stock)"
     [[ -f /sys/module/zswap/parameters/enabled ]] && echo "zswap         : $(cat /sys/module/zswap/parameters/enabled)"
-    swapon --show 2>/dev/null | grep -q . && echo "Swap actif    : oui" || echo "Swap actif    : non"
+    grep -q . < <(swapon --show 2>/dev/null) && echo "Swap actif    : oui" || echo "Swap actif    : non"
     systemctl is-enabled bc250-core-unlock.service &>/dev/null && echo "Unlock 8 cores (service) : activé"
     systemctl is-enabled bc250-smu-oc &>/dev/null && echo "CPU OC (service)          : activé"
     command -v umr &>/dev/null && echo "umr           : installé" || echo "umr           : absent"

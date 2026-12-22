@@ -7,6 +7,7 @@
 # l'outil officiel vendorisé, qui gère lui-même le reboot en shell UEFI.
 set -uo pipefail
 source "${BC250_ROOT}/lib/common.sh"
+load_config
 
 title "02 - BIOS/UEFI modifié (8 cœurs intégrés + VRAM 512Mo)"
 require_root

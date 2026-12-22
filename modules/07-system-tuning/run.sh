@@ -3,6 +3,7 @@
 # CPU désactivées, MangoHud pour le monitoring en jeu.
 set -uo pipefail
 source "${BC250_ROOT}/lib/common.sh"
+load_config
 
 title "07 - Réglages système (zswap / mitigations / MangoHud)"
 require_root

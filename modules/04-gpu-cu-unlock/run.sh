@@ -10,6 +10,7 @@
 # n'est pas symétrique (nécessite alors du masquage sélectif de WGP).
 set -uo pipefail
 source "${BC250_ROOT}/lib/common.sh"
+load_config
 
 title "04 - Déblocage des Compute Units GPU (CU)"
 require_root
