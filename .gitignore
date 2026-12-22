@@ -1,3 +1,5 @@
 config/bc250-beast.conf
 logs/*
 !logs/.gitkeep
+__pycache__/
+*.pyc

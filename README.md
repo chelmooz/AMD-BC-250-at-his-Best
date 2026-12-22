@@ -35,6 +35,13 @@ source code of the community repositories (vendored in `vendor/`).
 
 ## Quick start
 
+Clonez avec les submodules (sinon `vendor/` reste vide) :
+
+```bash
+git clone --recurse-submodules <URL-du-dépôt> bc250-beast
+cd bc250-beast
+```
+
 ```bash
 sudo ./install.sh
 ```

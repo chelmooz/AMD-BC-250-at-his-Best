@@ -35,6 +35,13 @@ source réel des dépôts communautaires (vendorisés dans `vendor/`).
 
 ## Démarrage rapide
 
+Clonez avec les submodules (sinon `vendor/` reste vide) :
+
+```bash
+git clone --recurse-submodules <URL-du-dépôt> bc250-beast
+cd bc250-beast
+```
+
 ```bash
 sudo ./install.sh
 ```
