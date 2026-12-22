@@ -21,7 +21,9 @@ EXPECTED_SUBMODULES = {
 }
 
 
-def run_bash(body: str, env: dict | None = None, cwd: Path | None = None) -> subprocess.CompletedProcess[str]:
+def run_bash(
+    body: str, env: dict | None = None, cwd: Path | None = None, timeout: int = 120
+) -> subprocess.CompletedProcess[str]:
     """Exécute un fragment bash dans un environnement contrôlé (sans sudo ni matériel)."""
     full_env = os.environ.copy()
     if env:
@@ -32,7 +34,7 @@ def run_bash(body: str, env: dict | None = None, cwd: Path | None = None) -> sub
         env=full_env,
         text=True,
         capture_output=True,
-        timeout=120,
+        timeout=timeout,
     )
 
 
