@@ -38,7 +38,7 @@ source code of the community repositories (vendored in `vendor/`).
 Clone with submodules (otherwise `vendor/` stays empty):
 
 ```bash
-git clone --recurse-submodules <URL-du-dépôt> bc250-beast
+git clone --recurse-submodules https://github.com/chelmooz/AMD-BC-250-at-his-Best.git bc250-beast
 cd bc250-beast
 ```
 

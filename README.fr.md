@@ -38,7 +38,7 @@ source réel des dépôts communautaires (vendorisés dans `vendor/`).
 Clonez avec les submodules (sinon `vendor/` reste vide) :
 
 ```bash
-git clone --recurse-submodules <URL-du-dépôt> bc250-beast
+git clone --recurse-submodules https://github.com/chelmooz/AMD-BC-250-at-his-Best.git bc250-beast
 cd bc250-beast
 ```
 

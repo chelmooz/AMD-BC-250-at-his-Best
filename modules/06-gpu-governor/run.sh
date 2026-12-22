@@ -145,6 +145,10 @@ governor_checkout_tag() {
 # Écrit la config avec sauvegarde préalable de l'existant.
 governor_write_config() {
     local temp="$1" freq="$2" volt="$3" default_cfg="$4" rendered tmp backup
+    if [[ "${DRY_RUN:-0}" == "1" && ! -f "$default_cfg" ]]; then
+        log "[DRY-RUN] ${default_cfg} absent : courbe non prévisualisable, aucune écriture ni accès réseau."
+        return 0
+    fi
     rendered="$(governor_render_config "$temp" "$freq" "$volt" "$default_cfg")" || exit 1
     if [[ "${DRY_RUN:-0}" == "1" ]]; then
         log "[DRY-RUN] sauvegarde de ${CONF_FILE} si existant, puis écriture :"
