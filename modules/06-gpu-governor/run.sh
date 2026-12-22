@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Module 06 - Overclock GPU via le gouverneur cyan-skillfish (tag v0.4.15 figé).
+# Module 06 — Overclock GPU via le gouverneur cyan-skillfish (tag v0.4.15 figé).
 # Cycle de vie complet : clone figé, build Rust, validation et configuration TOML.
 set -uo pipefail
 # shellcheck disable=SC1091
@@ -174,7 +174,7 @@ check_build_deps() {
     if [[ ${#missing[@]} -gt 0 ]]; then
         err "Dépendances de build manquantes :"
         for m in "${missing[@]}"; do
-            echo "  ? $m"
+            echo "  ❌ $m"
         done
         echo
         local distro; distro="$(detect_distro)"
@@ -237,7 +237,7 @@ main() {
 
     cat <<EOF
 
-⚠  Le binaire est compilé. Suivez le README du dépôt pour l'installation
+⚠️  Le binaire est compilé. Suivez le README du dépôt pour l'installation
     exacte (service systemd, chemins) :
         ${REPO_DIR}/README.md
     Une fois le binaire/service installés par le dépôt lui-même, revenez
@@ -268,7 +268,7 @@ Progression recommandée par Old Lamer :
   rapporté, ~360W / 30A, d'où l'importance des connecteurs Molex
   additionnels du module 01).
 
-⚠  IMPORTANT : testez ce fichier de config MANUELLEMENT (démarrage du
+⚠️  IMPORTANT : testez ce fichier de config MANUELLEMENT (démarrage du
     service en avant-plan / à la main) avant de l'activer au boot.
     N'activez PAS le service automatiquement depuis ce script.
 EOF
@@ -278,7 +278,7 @@ EOF
             log "[DRY-RUN] systemctl restart cyan-skillfish-governor-smu"
         else
             systemctl restart cyan-skillfish-governor-smu 2>/dev/null \
-                || warn "Le nom exact du service peut différer selon la version du dépôt - vérifiez avec 'systemctl list-units | grep -i cyan'."
+                || warn "Le nom exact du service peut différer selon la version du dépôt — vérifiez avec 'systemctl list-units | grep -i cyan'."
         fi
     fi
 
